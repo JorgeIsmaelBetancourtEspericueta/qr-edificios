@@ -1,0 +1,634 @@
+<div
+  class="relative max-w-full px-6 py-14 bg-gradient-to-r from-[#e67e00] via-[#f7941d] to-[#e67e00] overflow-hidden"
+>
+  <!-- efectos decorativos -->
+  <div class="absolute -top-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-[#0056a3]/15 rounded-full blur-3xl"></div>
+
+  <div class="relative flex flex-col items-center text-center">
+    <!-- ÍCONO -->
+    <div
+      class="mb-5 flex items-center justify-center w-16 h-16 rounded-2xl bg-white/20 text-white text-3xl"
+    >
+      <i class="fa-solid fa-school"></i>
+    </div>
+
+    <!-- TÍTULO -->
+    <h1
+      class="font-extrabold tracking-tight text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl"
+    >
+      Edificio Administrativo
+    </h1>
+
+    <!-- SUBTÍTULO -->
+    <p class="mt-4 text-white/90 text-base sm:text-lg md:text-xl">Instituto Tecnológico de Tepic</p>
+  </div>
+</div>
+
+<div class="bg-slate-200 max-w-full py-10">
+  <!-- TÍTULO -->
+  <div class="flex justify-center mb-12">
+    <div
+      class="relative inline-flex items-center gap-4 px-8 py-3 rounded-full bg-white shadow-md border-l-4 border-orange-400"
+    >
+      <i class="fa-solid fa-layer-group text-orange-400 text-xl"></i>
+      <h3 class="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-800">Planta baja</h3>
+    </div>
+  </div>
+
+  <!-- CONTENIDO -->
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6">
+    <!-- Card  Servicios escolares-->
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-file-lines text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Servicios escolares</h4>
+        </div>
+
+        <p class="text-slate-200 text-sm pb-3.5">
+          Trámites de inscripción, constancias y gestión académica.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 254</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-servicios').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <!-- Imagen Servicios escolares-->
+    <div
+      id="modal-servicios"
+      class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+    >
+      <div
+        class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+      >
+        <button
+          onclick="document.getElementById('modal-servicios').classList.add('hidden')"
+          class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg transition-transform active:scale-90 z-[1000]"
+        >
+          ✕
+        </button>
+
+        <img
+          class="rounded-md block w-full h-auto"
+          src="/administrativo/Administrativo.jpg"
+          alt="Vista previa"
+        />
+      </div>
+
+      <div
+        class="absolute inset-0 -z-10"
+        onclick="document.getElementById('modal-servicios').classList.add('hidden')"
+      ></div>
+    </div>
+
+    <!-- Card Recursos Humanos-->
+
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-file-lines text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Recursos Humanos</h4>
+        </div>
+
+        <p class="text-slate-200 text-sm pb-3.5">
+          Atención al personal, contratos y procesos administrativos.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 254</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-recursos').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <!-- -->
+    <div
+      id="modal-recursos"
+      class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+    >
+      <div
+        class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+      >
+        <button
+          onclick="document.getElementById('modal-recursos').classList.add('hidden')"
+          class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg transition-transform active:scale-90 z-[1000]"
+        >
+          ✕
+        </button>
+
+        <img
+          class="rounded-md block w-full h-auto"
+          src="/administrativo/images.jpg"
+          alt="Vista previa"
+        />
+      </div>
+
+      <div
+        class="absolute inset-0 -z-10"
+        onclick="document.getElementById('modal-servicios').classList.add('hidden')"
+      ></div>
+    </div>
+
+    <!-- Card Comunicación y Difusión -->
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-file-lines text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Comunicación y Difusión</h4>
+        </div>
+
+        <p class="text-slate-200 text-sm pb-3.5">
+          Área encargada de la difusión de información institucional, eventos, comunicados oficiales
+          y manejo de imagen del instituto.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 254</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-comunicacion').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="modal-comunicacion"
+      class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+    >
+      <div
+        class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+      >
+        <button
+          onclick="document.getElementById('modal-comunicacion').classList.add('hidden')"
+          class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg transition-transform active:scale-90 z-[1000]"
+        >
+          ✕
+        </button>
+
+        <img
+          class="rounded-md block w-full h-auto"
+          src="/administrativo/images.jpg"
+          alt="Vista previa"
+        />
+      </div>
+
+      <div
+        class="absolute inset-0 -z-10"
+        onclick="document.getElementById('modal-comunicacion').classList.add('hidden')"
+      ></div>
+    </div>
+
+    <!-- Comunicación y difusión-->
+    <div
+      id="modal-recursos"
+      class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+    >
+      <div
+        class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+      >
+        <button
+          onclick="document.getElementById('modal-comunicacion').classList.add('hidden')"
+          class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg transition-transform active:scale-90 z-[1000]"
+        >
+          ✕
+        </button>
+
+        <img
+          class="rounded-md block w-full h-auto"
+          src="/administrativo/images.jpg"
+          alt="Vista previa"
+        />
+      </div>
+
+      <div
+        class="absolute inset-0 -z-10"
+        onclick="document.getElementById('modal-servicios').classList.add('hidden')"
+      ></div>
+    </div>
+
+    <!-- Centro de cómputo -->
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-file-lines text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Centro de Cómputo</h4>
+        </div>
+
+        <p class="text-slate-200 text-sm pb-3.5">
+          Área responsable del desarrollo, administración y mantenimiento de la infraestructura
+          tecnológica que utiliza el Instituto Tecnológico de Tepic.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 254</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-comunicacion').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+      <div class="flex items-center gap-4 mb-4">
+        <i class="fa-solid fa-restroom text-amber-400 text-2xl"></i>
+        <h4 class="text-lg font-semibold text-white">Sanitarios</h4>
+      </div>
+      <p class="text-slate-200 text-sm">La planta cuenta con sanitarios disponibles</p>
+    </div>
+  </div>
+</div>
+
+<div class="bg-slate-100 max-w-full py-10">
+  <div class="flex justify-center mb-12">
+    <div
+      class="relative inline-flex items-center gap-4 px-8 py-3 rounded-full bg-white shadow-md border-l-4 border-orange-400"
+    >
+      <i class="fa-solid fa-layer-group text-orange-400 text-xl"></i>
+      <h3 class="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-800">Planta alta</h3>
+    </div>
+  </div>
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6">
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-user-tie text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Dirección</h4>
+        </div>
+        <p class="text-slate-200 text-sm pb-3.5">
+          Oficina principal donde se gestionan asuntos administrativos y académicos de alta
+          prioridad.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 201</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-direccion').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-sitemap text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Subdirecciones</h4>
+        </div>
+        <p class="text-slate-200 text-sm pb-3.5">
+          Subdirecciones Académica, Administrativa y de Planeación y Vinculación.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 205</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-subdirecciones').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-money-bill text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Recursos Financieros</h4>
+        </div>
+        <p class="text-slate-200 text-sm pb-3.5">
+          Gestión de ingresos, pagos y transacciones económicas de la institución.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 15:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 210</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-financieros').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col justify-between h-full"
+    >
+      <div>
+        <div class="flex items-center gap-4 mb-4">
+          <i class="fa-solid fa-magnifying-glass-chart text-amber-400 text-2xl"></i>
+          <h4 class="text-lg font-semibold text-white">Planeación y Presupuesto</h4>
+        </div>
+        <p class="text-slate-200 text-sm pb-3.5">
+          Supervisión del desarrollo institucional y coordinación de infraestructura.
+        </p>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-regular fa-clock text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium"
+              >08:00 - 16:00 <span class="text-xs text-slate-400 ml-1">(Lun-Vie)</span></span
+            >
+          </div>
+          <div class="flex items-center gap-3 text-slate-200 group">
+            <div
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 group-hover:bg-amber-400/20 transition-colors"
+            >
+              <i class="fa-solid fa-phone-flip text-amber-400 text-sm"></i>
+            </div>
+            <span class="text-sm font-medium uppercase tracking-wider">Ext. 215</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-end w-full mt-auto">
+        <button
+          onclick="document.getElementById('modal-planeacion').classList.remove('hidden')"
+          class="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2 px-4 rounded-lg text-xs transition shadow-md"
+        >
+          Ver Imagen
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="bg-slate-700 rounded-xl p-6 shadow-lg hover:scale-105 transition flex flex-col h-full"
+    >
+      <div class="flex items-center gap-4 mb-4">
+        <i class="fa-solid fa-restroom text-amber-400 text-2xl"></i>
+        <h4 class="text-lg font-semibold text-white">Sanitarios</h4>
+      </div>
+      <p class="text-slate-200 text-sm">
+        Ubicados en el extremo del pasillo principal de la planta alta.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div
+  id="modal-direccion"
+  class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+>
+  <div
+    class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+  >
+    <button
+      onclick="document.getElementById('modal-direccion').classList.add('hidden')"
+      class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg"
+    >
+      ✕
+    </button>
+    <img
+      class="rounded-md block w-full h-auto"
+      src="/administrativo/direccion.jpg"
+      alt="Dirección"
+    />
+  </div>
+</div>
+
+<div
+  id="modal-subdirecciones"
+  class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+>
+  <div
+    class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+  >
+    <button
+      onclick="document.getElementById('modal-subdirecciones').classList.add('hidden')"
+      class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg"
+    >
+      ✕
+    </button>
+    <img
+      class="rounded-md block w-full h-auto"
+      src="/administrativo/subdirecciones.jpg"
+      alt="Subdirecciones"
+    />
+  </div>
+</div>
+
+<div
+  id="modal-financieros"
+  class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+>
+  <div
+    class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+  >
+    <button
+      onclick="document.getElementById('modal-financieros').classList.add('hidden')"
+      class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg"
+    >
+      ✕
+    </button>
+    <img
+      class="rounded-md block w-full h-auto"
+      src="/administrativo/financieros.jpg"
+      alt="Financieros"
+    />
+  </div>
+</div>
+
+<div
+  id="modal-planeacion"
+  class="hidden fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm"
+>
+  <div
+    class="relative p-2 bg-white rounded-lg shadow-2xl max-w-[90%] md:max-w-md animate-in fade-in zoom-in duration-300"
+  >
+    <button
+      onclick="document.getElementById('modal-planeacion').classList.add('hidden')"
+      class="absolute -top-3 -right-3 bg-red-600 hover:bg-red-700 text-white rounded-full w-8 h-8 flex items-center justify-center shadow-lg"
+    >
+      ✕
+    </button>
+    <img
+      class="rounded-md block w-full h-auto"
+      src="/administrativo/planeacion.jpg"
+      alt="Planeación"
+    />
+  </div>
+</div>
